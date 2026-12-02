@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header>
+    <h1>Miguel</h1>
+    <input placeholder="Pon el nuevo título">
+    <button id="botonTitulo" class="boton">Cambiar título</button>
+    <button class="btn-hamburguesa" aria-label="Abrir menú">☰</button>
+    <nav class="menu-nav">
+      <ul>
+        <li><a href="#musica">Música</a></li>
+        <li><a href="#deporte">Deporte</a></li>
+        <li><a href="#estudios">Estudios</a></li>
+        <li><a href="#preguntas">Preguntas frecuentes</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contenedor">
+    <section class="tarjetas">
+      <article id="musica" class="tarjeta">
+        <h2>Música</h2>
+        <button id="boton" class="boton">Haz clic aquí</button>
+      </article>
+      <article id="deporte" class="tarjeta">
+        <h2>Deporte</h2>
+        <button id="botonEj2" class="boton">Pulsa</button>
+      </article>
+      <article id="estudios" class="tarjeta">
+        <h2>Estudios</h2>
+      </article>
+    </section>
+
+    <section id="preguntas">
+      <h2>Preguntas frecuentes</h2>
+      <details>
+        <summary>¿Cómo te llamas?</summary>
+        <p>Miguel</p>
+      </details>
+      <details>
+        <summary>¿Cuáles son tus aficiones?</summary>
+        <p>Jugar</p>
+      </details>
+      <details>
+        <summary>¿A qué instituto vas?</summary>
+        <p>Voy al IES Francisco de Goya</p>
+      </details>
+    </section>
+  </main>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

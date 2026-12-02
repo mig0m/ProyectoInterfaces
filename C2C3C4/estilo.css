@@ -1,0 +1,68 @@
+body {
+    background: #f4f4f4;
+    text-align: center;
+    padding: 40px;
+}
+
+.tarjetas {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.tarjeta {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 200px;
+}
+
+.boton {
+    background-color: darkslateblue;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.boton:hover {
+    background-color: hotpink;
+}
+.destacado {
+    background-color: rgb(198, 68, 140);
+}
+
+.btn-hamburguesa {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .btn-hamburguesa {
+        display: inline-block;
+    }
+    .menu-nav {
+        display: none;
+    }
+    .menu-nav.abierto {
+        display: block;
+    }
+}
+
+summary {
+    cursor: pointer;
+    list-style: none;
+}
+summary::before {
+    content: "▶";
+    display: inline-block;
+    margin-right: 2px;
+}
+
+details[open] summary::before {
+    transform: rotate(90deg);
+}
+
+summary:hover {
+    color: hotpink;
+}

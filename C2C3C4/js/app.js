@@ -1,0 +1,54 @@
+console.log("app.js conectado");
+let header = document.querySelector("header");
+let tarjetas = document.querySelectorAll(".tarjeta");
+console.log("número de tarjetas:", tarjetas.length);
+
+let titulo = document.querySelector("h1");
+let botonTitulo = document.getElementById("botonTitulo");
+let inputTitulo = document.querySelector("input");
+botonTitulo.addEventListener("click", () => {
+    if (inputTitulo.value.trim()) titulo.textContent = inputTitulo.value;
+})
+
+let tarjeta = document.querySelector(".tarjetas").firstElementChild;
+let hermanoTarjeta = tarjeta.nextElementSibling;
+hermanoTarjeta.classList.add("destacado");
+
+let boton = document.getElementById("boton");
+boton.addEventListener("click", () => {
+    tarjeta.classList.toggle("destacado");
+});
+// La parte de arriba es el js de mi ejercicio anterior
+let botonEj2 = document.getElementById("botonEj2");
+// botonEj2.addEventListener("click", () => console.log("Hola")); este es el 2.2, como pusiste que hay que cambiar el mensaje por una acción real entonces dejo comentado esto para que sepas que lo he hecho
+botonEj2.addEventListener("click", function() {
+    this.classList.toggle("destacado"); // aquí cambio el color de fondo del botón pero como tiene hover entonces deberías quitar el ratón de encima de él para que se vea el cambio
+});
+
+let tarjetaEstudio = hermanoTarjeta.nextElementSibling;
+/*tarjetaEstudio.addEventListener("mouseover", function() => {
+    this.classList.toggle("destacado");
+}); 2.4 este es el mouseover con función sin nombre*/
+tarjetaEstudio.addEventListener("mouseover", claseDestacado);
+function claseDestacado() {
+    this.classList.toggle("destacado");
+}
+// mouseover ocurre cuando el ratón pasa por encima de un elemento, mientras que hover aparte de detectar cuando entras a un elemento también detecta cuando sales.
+
+let btnHamburguesa = document.querySelector(".btn-hamburguesa");
+let menu = document.querySelector(".menu-nav");
+btnHamburguesa.addEventListener("click", alternarMenu);
+function alternarMenu() {
+    menu.classList.toggle("abierto");
+}
+
+let preguntas = document.querySelectorAll("details");
+preguntas.forEach((pregunta) => {
+    pregunta.addEventListener("toggle", () => {
+        if (pregunta.open) {
+            preguntas.forEach((pr) => {
+                if (pr !== pregunta) pr.open = false;
+            });
+        }
+    });
+});
